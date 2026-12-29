@@ -90,8 +90,10 @@ Each mod works on its own. Install one, or all of them.
 
 **They pick up from each other.**
 
-- **Hypermonitors** reads fast belts and pipes at their real rate, and Hyper machines, containers and drone ports too.
-- **Hyperdepot** builds from Hyperstorage containers, as it does from the game's.
+- **Hypermonitors** reads fast belts and pipes at their real rate, and Hyper machines, containers, silos, fluid tanks and drone ports too. From 0.5.2 it also reads teleporters (Teleport Logistics 0.7.0), spawners and sinks (Hyperspawner 0.3.1) and depot ports (Hyperdepot 0.5.1).
+- **Hyperdepot** builds from Hyperstorage containers and uploads them with one key, as it does with the game's.
+- **Hyperstorage** tanks pass as much as the pipe on each port, so Hyperpipes run at full speed.
+- **Hypertweaks** makes Hyperbelts, Hyperlifts and Hyperpipes longer too, and builds them without poles or supports.
 - **Teleport Logistics** has no rate limit of its own, so one input takes a Hyperbelt Flux at full speed.
 - **Hyperspawner** fills a Flux belt at 240,000 a minute, to test a line before you build the factory behind it.
 
