@@ -66,19 +66,17 @@ Each mod works on its own. Install one, or all of them.
 
 <br clear="left">
 
-### Make it yours
-
-<a href="https://github.com/josh-tf/cladding"><img align="left" alt="" src="media/cladding.png" width="96" height="96"></a>
-
-**[Cladding](https://github.com/josh-tf/cladding)**<br>Nineteen finishes for your buildings, belts and pipes, from wood and stone to leather and camo, painted on in the game's own Customizer<br>Get it from [GitHub](https://github.com/josh-tf/cladding)
-
-<br clear="left">
-
 ### Also by me
 
 <a href="https://github.com/josh-tf/teleport-logistics"><img align="left" alt="" src="media/teleport-logistics.png" width="96" height="96"></a>
 
 **[Teleport Logistics](https://github.com/josh-tf/teleport-logistics)**<br>Long-distance transport for items, fluids and players<br>Get it from [GitHub](https://github.com/josh-tf/teleport-logistics) or [ficsit.app](https://ficsit.app/mod/TeleportLogistics)
+
+<br clear="left">
+
+<a href="https://github.com/josh-tf/cladding"><img align="left" alt="" src="media/cladding.png" width="96" height="96"></a>
+
+**[Cladding](https://github.com/josh-tf/cladding)**<br>Nineteen finishes for your buildings, belts and pipes, from wood and stone to leather and camo, painted on in the game's own Customizer<br>Get it from [GitHub](https://github.com/josh-tf/cladding)
 
 <br clear="left">
 
