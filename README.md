@@ -74,6 +74,12 @@ Each mod works on its own. Install one, or all of them.
 
 <br clear="left">
 
+<a href="https://github.com/josh-tf/cladding"><img align="left" alt="" src="media/cladding.png" width="96" height="96"></a>
+
+**[Cladding](https://github.com/josh-tf/cladding)**<br>Nineteen finishes for your buildings, belts and pipes, from wood and stone to leather and camo, painted on in the game's own Customizer<br>Get it from [GitHub](https://github.com/josh-tf/cladding)
+
+<br clear="left">
+
 ## How they work together
 
 **Tiers match.** One belt or pipe of a tier feeds a Hypermachine of the same tier, whatever the recipe. These are the default rates:
@@ -95,6 +101,7 @@ Each mod works on its own. Install one, or all of them.
 - **Hyperstorage** tanks pass as much as the pipe on each port, so Hyperpipes run at full speed.
 - **Hypertweaks** makes Hyperbelts, Hyperlifts and Hyperpipes longer too, and builds them without poles or supports.
 - **Teleport Logistics** has no rate limit of its own, so one input takes a Hyperbelt Flux at full speed.
+- **Cladding** also paints Hyperbelts, Hyperlifts, Hyperpipes, Hyperstorage's containers and tanks, and Hypermachines' Awesome Sinks. The lights on belts and lifts stay as they are.
 - **Hyperspawner** fills a Flux belt at 240,000 a minute, to test a line before you build the factory behind it.
 
 **One build menu tab, if you want it.** Buildings sit beside the game's own. Most Hyper mods can move theirs to a shared **Hyper** tab instead: pause menu > **Mods** > the mod > **Show in the Hyper build menu tab**.
@@ -104,6 +111,7 @@ Each mod works on its own. Install one, or all of them.
 - **Faster production:** Hyperbelt, Hyperpipes and Hypermachines. Hypermachines needs the other two, or other mods as fast, because the game's own belts and pipes can't feed even a Mk.1.
 - **A tidier factory, at vanilla speeds:** Hyperstorage, Hyperdepot and Hypermonitors.
 - **A few comforts only:** Hypertweaks.
+- **A better looking factory:** Cladding.
 
 ## Install
 
