@@ -1,6 +1,6 @@
-![The Hyper series. The nine Hyper mods, each shown by its buildings: Hyperbelt, Hyperpipes, Hypermachines, Hyperdrones, Hyperstorage, Hyperdepot, Hypermonitors, Hypertweaks and Hyperspawner](media/banner.png)
+![The Hyper series. The ten Hyper mods, each shown by its buildings: Hyperbelt, Hyperpipes, Hypermachines, Hyperdrones, Hypertrains, Hyperstorage, Hyperdepot, Hypermonitors, Hypertweaks and Hyperspawner](media/banner.png)
 
-Unofficial [Satisfactory](https://www.satisfactorygame.com/) mods for factories that have outgrown the game's limits: faster belts, pipes, machines and drones, with additional storage, monitoring and tools to support them.
+Unofficial [Satisfactory](https://www.satisfactorygame.com/) mods for factories that have outgrown the game's limits: faster belts, pipes, machines, drones and trains, with additional storage, monitoring and tools to support them.
 
 Each mod works on its own. Install one, or all of them.
 
@@ -29,6 +29,12 @@ Each mod works on its own. Install one, or all of them.
 <a href="https://github.com/josh-tf/hyperdrones"><img align="left" alt="" src="media/hyperdrones.png" width="96" height="96"></a>
 
 **[Hyperdrones](https://github.com/josh-tf/hyperdrones)**<br>Faster drones with larger loads and advanced routes of up to 32 stops<br>Get it from [GitHub](https://github.com/josh-tf/hyperdrones)
+
+<br clear="left">
+
+<a href="https://github.com/josh-tf/hypertrains"><img align="left" alt="" src="media/hypertrains.png" width="96" height="96"></a>
+
+**[Hypertrains](https://github.com/josh-tf/hypertrains)**<br>Locomotives, freight cars, platforms and stations in six tiers plus the Flux, and routes with stock targets that several trains can share<br>Get it from [GitHub](https://github.com/josh-tf/hypertrains)
 
 <br clear="left">
 
