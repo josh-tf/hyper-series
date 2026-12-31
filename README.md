@@ -86,6 +86,12 @@ Each mod works on its own. Install one, or all of them.
 
 <br clear="left">
 
+<a href="https://github.com/josh-tf/factory-vibecoder"><img align="left" alt="" src="media/factory-vibecoder.png" width="96" height="96"></a>
+
+**[Factory Vibecoder](https://github.com/josh-tf/factory-vibecoder)**<br>A terminal and a phone to chat with an AI that sees your factory, answers questions and plans blueprints. Bring your own key, or run a free one on your computer<br>Get it from [GitHub](https://github.com/josh-tf/factory-vibecoder)
+
+<br clear="left">
+
 ## How they work together
 
 **Tiers match.** One belt or pipe of a tier feeds a Hypermachine of the same tier, whatever the recipe. These are the default rates:
