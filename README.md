@@ -1,4 +1,4 @@
-![The Hyper series. The ten Hyper mods, each shown by its buildings: Hyperbelt, Hyperpipes, Hypermachines, Hyperdrones, Hypertrains, Hyperstorage, Hyperdepot, Hypermonitors, Hypertweaks and Hyperspawner](media/banner.png)
+![The Hyper series. The eleven Hyper mods, each shown by what it adds: Hyperbelt, Hyperpipes, Hypermachines, Hyperdrones, Hypertrains, Hyperstorage, Hyperdepot, Hypermonitors, Hypertool, Hypertweaks and Hyperspawner](media/banner.png)
 
 Unofficial [Satisfactory](https://www.satisfactorygame.com/) mods for factories that have outgrown the game's limits: faster belts, pipes, machines, drones and trains, with additional storage, monitoring and tools to support them.
 
@@ -26,7 +26,9 @@ Each mod works on its own. Install one, or all of them.
 
 <a href="https://github.com/josh-tf/hypermonitors"><img align="left" alt="Hypermonitors" src="media/hypermonitors.png" width="96" height="96"></a>**[Hypermonitors](https://github.com/josh-tf/hypermonitors)**<br>Live monitoring for belts, pipes, machines, storage and power, with screens to display it all<br>Get it from [GitHub](https://github.com/josh-tf/hypermonitors)<br clear="left">
 
-### Tweak and test
+### Build, tweak and test
+
+<a href="https://github.com/josh-tf/hypertool"><img align="left" alt="Hypertool" src="media/hypertool.png" width="96" height="96"></a>**[Hypertool](https://github.com/josh-tf/hypertool)**<br>A hand-held tool that moves, clones and upgrades parts of your factory with their belts, pipes and power lines still connected<br>Get it from [GitHub](https://github.com/josh-tf/hypertool)<br clear="left">
 
 <a href="https://github.com/josh-tf/hypertweaks"><img align="left" alt="Hypertweaks" src="media/hypertweaks.png" width="96" height="96"></a>**[Hypertweaks](https://github.com/josh-tf/hypertweaks)**<br>Optional quality of life settings, from inventory size to node purity, all off by default<br>Get it from [GitHub](https://github.com/josh-tf/hypertweaks) or [ficsit.app](https://ficsit.app/mod/Hypertweaks)<br clear="left">
 
@@ -59,6 +61,7 @@ Each mod works on its own. Install one, or all of them.
 - **Hypermonitors** reads fast belts and pipes at their real rate, and Hyper machines, containers, silos, fluid tanks and drone ports too. From 0.5.2 it also reads teleporters (Teleport Logistics 0.7.0), spawners and sinks (Hyperspawner 0.3.1) and depot ports (Hyperdepot 0.5.1).
 - **Hyperdepot** builds from Hyperstorage containers and uploads them with one key, as it does with the game's.
 - **Hyperstorage** tanks pass as much as the pipe on each port, so Hyperpipes run at full speed.
+- **Hypertool** moves and clones most of the other mods' buildings, and upgrades belts, pipes and machines to their tiers.
 - **Hypertweaks** makes Hyperbelts, Hyperlifts and Hyperpipes longer too, and builds them without poles or supports.
 - **Teleport Logistics** has no rate limit of its own, so one input takes a Hyperbelt Flux at full speed.
 - **Cladding** also paints Hyperbelts, Hyperlifts, Hyperpipes, Hyperstorage's containers and tanks, and Hypermachines' Awesome Sinks. The lights on belts and lifts stay as they are.
@@ -70,6 +73,7 @@ Each mod works on its own. Install one, or all of them.
 
 - **Faster production:** Hyperbelt, Hyperpipes and Hypermachines. Hypermachines needs the other two, or other mods as fast, because the game's own belts and pipes can't feed even a Mk.1.
 - **A tidier factory, at vanilla speeds:** Hyperstorage, Hyperdepot and Hypermonitors.
+- **Rearranging a factory you already have:** Hypertool.
 - **A few comforts only:** Hypertweaks.
 - **A better looking factory:** Cladding.
 
